@@ -1,4 +1,4 @@
-# The Cozy Crumb
+# The Golden Crust 
 
 A responsive bakery website developed as a Cs-181
 Application of ICT semester project.
